@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Emaar Vista — an immersive real estate platform showcasing Emaar's finest residences with cinematic room experiences. Discover, explore, and enquire.">
+  <title>Emaar Vista — Cinematic Real Estate Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ambient grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#home" aria-label="Emaar Vista home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L3 8.5V21H9.5V14.5H14.5V21H21V8.5L12 2Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+            <path d="M12 2V8.5" stroke="currentColor" stroke-width="1.2"/>
+          </svg>
+        </span>
+        <span class="brand-name">EMAAR <span class="brand-light">VISTA</span></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#collections">Collections</a></li>
+          <li><a class="nav-link" href="#experience">The Experience</a></li>
+          <li><a class="nav-link" href="#platform">Platform</a></li>
+          <li><a class="nav-link" href="#enquire">Enquire</a></li>
+        </ul>
+        <a class="btn btn-primary btn-small nav-cta" href="#enquire">
+          <span>Book a private viewing</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <!-- Hero -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-media" aria-hidden="true">
+        <div class="hero-slide hero-slide-a"></div>
+        <div class="hero-slide hero-slide-b"></div>
+        <div class="hero-vignette"></div>
+        <div class="hero-vignette-bottom"></div>
+      </div>
+
+      <div class="hero-content container">
+        <p class="eyebrow hero-eyebrow reveal">
+          <span class="eyebrow-line"></span>
+          <span>The Emaar Collection</span>
+        </p>
+        <h1 class="hero-title reveal">
+          <span class="hero-title-line">Where life</span>
+          <span class="hero-title-line hero-title-italic">becomes cinematic.</span>
+        </h1>
+        <p class="hero-lead reveal">
+          Discover Emaar's most extraordinary residences through immersive, room-by-room experiences. 
+          Crafted for those who expect more than a home.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#experience">
+            <span>Explore the rooms</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#collections">
+            <span>View collections</span>
+          </a>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <p class="stat-value"><span class="stat-num" data-count="45">0</span><span class="stat-suffix">+</span></p>
+            <p class="stat-label">Signature residences</p>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <p class="stat-value"><span class="stat-num" data-count="12">0</span></p>
+            <p class="stat-label">Prime communities</p>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <p class="stat-value"><span class="stat-num" data-count="360">0</span><span class="stat-suffix">°</span></p>
+            <p class="stat-label">Immersive tours</p>
+          </div>
+        </div>
+      </div>
+
+      <a class="hero-scroll" href="#collections" aria-label="Scroll to collections">
+        <span class="hero-scroll-line"></span>
+        <span class="hero-scroll-text">Scroll</span>
+      </a>
+
+      <div class="hero-location container">
+        <p class="hero-location-text">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:-2px"><path d="M12 21C12 21 5 14.5 5 9.5C5 5.63401 8.13401 2.5 12 2.5C15.866 2.5 19 5.63401 19 9.5C19 14.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.2"/><circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.2"/></svg>
+          Dubai, United Arab Emirates
+        </p>
+      </div>
+    </section>
+
+    <!-- Trust bar -->
+    <div class="trust-bar">
+      <div class="container trust-bar-inner">
+        <p class="trust-label">A curated showcase of</p>
+        <div class="trust-names" aria-label="Emaar communities">
+          <span>Downtown Dubai</span>
+          <span class="trust-dot" aria-hidden="true"></span>
+          <span>Dubai Hills Estate</span>
+          <span class="trust-dot" aria-hidden="true"></span>
+          <span>Emaar Beachfront</span>
+          <span class="trust-dot" aria-hidden="true"></span>
+          <span>Dubai Creek Harbour</span>
+          <span class="trust-dot" aria-hidden="true"></span>
+          <span>Arabian Ranches</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Collections / Property showcase -->
+    <section class="section section-collections" id="collections" aria-labelledby="collections-heading">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <p class="eyebrow reveal"><span class="eyebrow-line"></span><span>The Collections</span></p>
+            <h2 class="section-title reveal" id="collections-heading">Residences that define <br><span class="title-italic">the skyline.</span></h2>
+          </div>
+          <p class="section-lead reveal">
+            Handpicked Emaar addresses, each with a distinct character. From waterfront serenity to the pulse of Downtown.
+          </p>
+        </div>
+
+        <div class="filters reveal" aria-label="Filter properties">
+          <button class="filter-btn active" data-filter="all">All residences</button>
+          <button class="filter-btn" data-filter="penthouse">Penthouse</button>
+          <button class="filter-btn" data-filter="villa">Villa</button>
+          <button class="filter-btn" data-filter="apartment">Apartment</button>
+        </div>
+
+        <div class="property-grid" id="property-grid">
+          <!-- Card 1 -->
+          <article class="property-card reveal" data-category="penthouse" data-property="one-creek">
+            <button class="property-media" aria-label="Open The Grand Penthouse details">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1600&auto=format&fit=crop" alt="Luxurious penthouse living room with floor-to-ceiling windows overlooking Dubai skyline at dusk" loading="lazy">
+              <div class="property-media-overlay"></div>
+              <div class="property-badges">
+                <span class="badge badge-gold">Signature</span>
+                <span class="badge">Penthouse</span>
+              </div>
+              <div class="property-media-cta">
+                <span class="media-cta-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+                </span>
+                <span>View residence</span>
+              </div>
+            </button>
+            <div class="property-body">
+              <div class="property-top">
+                <p class="property-location">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21C12 21 5 14.5 5 9.5C5 5.63401 8.13401 2.5 12 2.5C15.866 2.5 19 5.63401 19 9.5C19 14.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.2"/><circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.2"/></svg>
+                  Dubai Creek Harbour
+                </p>
+                <p class="property-price">AED 24.5M</p>
+              </div>
+              <h3 class="property-name">The Grand Penthouse</h3>
+              <p class="property-tagline">One Creek Harbour · Panoramic skyline living</p>
+              <div class="property-specs">
+                <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21V7L12 3L21 7V21" stroke="currentColor" stroke-width="1.2"/><path d="M9 21V14H15V21" stroke="currentColor" stroke-width="1.2"/></svg>4 Beds</span>
+                <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12H20M4 12V6M4 12V18M20 12V6M20 12V18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>5 Baths</span>
+                <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8V4H8M16 4H20V8M20 16V20H16M8 20H4V16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>6,200 sq.ft</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="property-card reveal" data-category="villa" data-property="palm-hills">
+            <button class="property-media" aria-label="Open Palm Hills Villa details">
+              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1600&auto=format&fit=crop" alt="Modern luxury villa exterior with warm lighting and landscaped garden at twilight" loading="lazy">
+              <div class="property-media-overlay"></div>
+              <div class="property-badges">
+                <span class="badge">Villa</span>
+              </div>
+              <div class="property-media-cta">
+                <span class="media-cta-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+                </span>
+                <span>View residence</span>
+              </div>
+            </button>
+            <div class="property-body">
+              <div class="property-top">
+                <p class="property-location">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21C12 21 5 14.5 5 9.5C5 5.63401 8.13401 2.5 12 2.5C15.866 2.5 19 5.63401 19 9.5C19 14.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.2"/><circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.2"/></svg>
+                  Dubai Hills Estate
+                </p>
+                <p class="property-price">AED 18.9M</p>
+              </div>
+              <h3 class="property-name">Palm Hills Villa</h3>
+              <p class="property-tagline">Golf Place · A sanctuary in green</p>
+              <div class="property-specs">
+                <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21V7L12 3L21 7V21" stroke="currentColor" stroke-width="1.2"/><path d="M9 21V14H15V21" stroke="currentColor" stroke-width="1.2"/></svg>5 Beds</span>
+                <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12H20M4 12V6M4 12V18M20 12V6M20 12V18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>6 Baths</span>
+                <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8V4H8M16 4H20V8M20 16V20H16M8 20H4V16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>7,800 sq.ft</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="property-card reveal" data-category="apartment" data-property="address-residence">
+            <button class="property-media" aria-label="Open The Address Residence details">
+              <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1600&auto=format&fit=crop" alt="Elegant contemporary apartment living room with designer furniture and warm neutral tones" loading="lazy">
+              <div class="property-media-overlay"></div>
+              <div class="property-badges">
+                <span class="badge badge-gold">New</span>
+                <span class="badge">Apartment</span>
+              </div>
+              <div class="property-media-cta">
+                <span class="media-cta-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+                </span>
+                <span>View residence</span>
+              </div>
+            </button>
+            <div class="property-body">
+              <div class="property-top">
+                <p class="property-location">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21C12 21 5 14.5 5 9.5C5 5.63401 8.13401 2.5 12 2.5C15.866 2.5 19 5.63401 19 9.5C19 14.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.2"/><circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.2"/></svg>
+                  Downtown Dubai
+                </p>
+                <p class="property-price">AED 8.2M</p>
+              </div>
+              <h3 class="property-name">The Address Residence</h3>
+              <p class="property-tagline">Burj Vista · At the heart of it all</p>
+              <div class="property-specs">
+                <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21V7L12 3L21 7V21" stroke="currentColor" stroke-width="1.2"/><path d="M9 21V14H15V21" stroke="currentColor" stroke-width="1.2"/></svg>3 Beds</span>
+                <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12H20M4 12V6M4 12V18M20 12V6M20 12V18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>4 Baths</span>
+                <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8V4H8M16 4H20V8M20 16V20H16M8 20H4V16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>2,850 sq.ft</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="grid-note reveal" id="grid-note" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Cinematic Room Experience -->
+    <section class="section section-experience" id="experience" aria-labelledby="experience-heading">
+      <div class="experience-ambient" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header section-header-split section-header-light">
+          <div>
+            <p class="eyebrow reveal"><span class="eyebrow-line"></span><span>The Experience</span></p>
+            <h2 class="section-title reveal" id="experience-heading">Step inside. <br><span class="title-italic">Feel every room.</span></h2>
+          </div>
+          <p class="section-lead reveal">
+            Move through each space as if you were there. Our cinematic room tours capture the light, texture, and atmosphere that make an Emaar home unforgettable.
+          </p>
+        </div>
+
+        <div class="experience-layout reveal">
+          <!-- Main cinematic viewer -->
+          <div class="cinema">
+            <div class="cinema-frame" id="cinema-frame">
+              <div class="cinema-media">
+                <img id="cinema-image" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2000&auto=format&fit=crop" alt="The Grand Salon living room with panoramic views" class="cinema-img is-active">
+                <div class="cinema-scrim"></div>
+                <div class="cinema-scrim-top"></div>
+              </div>
+
+              <div class="cinema-topbar">
+                <div class="cinema-topbar-left">
+                  <span class="cinema-badge" id="cinema-residence">The Grand Penthouse</span>
+                  <span class="cinema-dot" aria-hidden="true"></span>
+                  <span class="cinema-location" id="cinema-location">Dubai Creek Harbour</span>
+                </div>
+                <div class="cinema-topbar-right">
+                  <span class="cinema-counter"><span id="cinema-index">01</span> / <span id="cinema-total">05</span></span>
+                </div>
+              </div>
+
+              <div class="cinema-caption">
+                <p class="cinema-label" id="cinema-label">The Grand Salon</p>
+                <h3 class="cinema-title" id="cinema-title">A living room that <span class="title-italic">breathes.</span></h3>
+                <p class="cinema-description" id="cinema-description">Double-height ceilings and floor-to-ceiling glass frame the Dubai skyline. A space designed for both grand gatherings and quiet, golden-hour moments.</p>
+              </div>
+
+              <div class="cinema-controls">
+                <button class="cinema-arrow" id="cinema-prev" aria-label="Previous room">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M19 12H5M5 12L11 6M5 12L11 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+                </button>
+                <div class="cinema-progress">
+                  <div class="cinema-progress-bar"><div class="cinema-progress-fill" id="cinema-progress-fill"></div></div>
+                </div>
+                <button class="cinema-arrow" id="cinema-next" aria-label="Next room">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Room thumbnails -->
+            <div class="room-strip" id="room-strip" aria-label="Room selection">
+              <button class="room-thumb active" data-room="0">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=400&auto=format&fit=crop" alt="Living room thumbnail" loading="lazy">
+                <span class="room-thumb-label">Living</span>
+              </button>
+              <button class="room-thumb" data-room="1">
+                <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=400&auto=format&fit=crop" alt="Kitchen thumbnail" loading="lazy">
+                <span class="room-thumb-label">Kitchen</span>
+              </button>
+              <button class="room-thumb" data-room="2">
+                <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=400&auto=format&fit=crop" alt="Bedroom thumbnail" loading="lazy">
+                <span class="room-thumb-label">Bedroom</span>
+              </button>
+              <button class="room-thumb" data-room="3">
+                <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=400&auto=format&fit=crop" alt="Bathroom thumbnail" loading="lazy">
+                <span class="room-thumb-label">Bath</span>
+              </button>
+              <button class="room-thumb" data-room="4">
+                <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?q=80&w=400&auto=format&fit=crop" alt="Terrace thumbnail" loading="lazy">
+                <span class="room-thumb-label">Terrace</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Room details panel -->
+          <aside class="room-details" aria-label="Room details">
+            <div class="room-details-inner">
+              <p class="room-details-kicker">About this space</p>
+              <h4 class="room-details-name" id="detail-name">The Grand Salon</h4>
+              <p class="room-details-text" id="detail-text">An expansive living area anchored by bespoke joinery and natural stone. The open plan flows seamlessly to the dining terrace, with automated lighting scenes that shift from day to evening.</p>
+              
+              <ul class="room-features" id="detail-features">
+                <li><span class="feature-dot"></span><span>Floor-to-ceiling glazing</span></li>
+                <li><span class="feature-dot"></span><span>Double-height ceiling (6.2m)</span></li>
+                <li><span class="feature-dot"></span><span>Private skyline terrace</span></li>
+                <li><span class="feature-dot"></span><span>Smart ambient lighting</span></li>
+              </ul>
+
+              <div class="room-details-divider"></div>
+
+              <div class="room-meta">
+                <div class="room-meta-item">
+                  <p class="room-meta-value" id="detail-size">1,240 sq.ft</p>
+                  <p class="room-meta-label">Room size</p>
+                </div>
+                <div class="room-meta-item">
+                  <p class="room-meta-value" id="detail-aspect">South-West</p>
+                  <p class="room-meta-label">Orientation</p>
+                </div>
+              </div>
+
+              <a class="btn btn-primary btn-block" href="#enquire" id="detail-enquire">
+                <span>Enquire about this residence</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              </a>
+              <p class="room-details-note">Private viewings available by appointment.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Platform / SaaS value prop -->
+    <section class="section section-platform" id="platform" aria-labelledby="platform-heading">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <p class="eyebrow reveal"><span class="eyebrow-line"></span><span>The Platform</span><span class="eyebrow-line"></span></p>
+          <h2 class="section-title reveal" id="platform-heading">More than a listing. <br><span class="title-italic">A sales experience.</span></h2>
+          <p class="section-lead reveal">Emaar Vista gives developers and agents a beautiful way to showcase properties, capture serious buyers, and close faster.</p>
+        </div>
+
+        <div class="platform-grid">
+          <div class="platform-card reveal">
+            <div class="platform-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7H20M4 12H20M4 17H12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.3"/></svg>
+            </div>
+            <h3 class="platform-card-title">Cinematic room tours</h3>
+            <p class="platform-card-text">Present every room with atmosphere and detail. A guided visual story that helps buyers feel at home before they arrive.</p>
+          </div>
+          <div class="platform-card reveal">
+            <div class="platform-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3V21M3 12H21" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.3"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.3"/></svg>
+            </div>
+            <h3 class="platform-card-title">Qualified lead capture</h3>
+            <p class="platform-card-text">Built-in enquiry flows connect interested buyers directly to your sales team with the context that matters.</p>
+          </div>
+          <div class="platform-card reveal">
+            <div class="platform-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 9L12 4L21 9L12 14L3 9Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M7 11.5V15.5L12 18L17 15.5V11.5" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="platform-card-title">Curated collections</h3>
+            <p class="platform-card-text">Organise properties by community, type, or lifestyle. Give every buyer a clear path to the right residence.</p>
+          </div>
+          <div class="platform-card reveal">
+            <div class="platform-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7H17V17H7V7Z" stroke="currentColor" stroke-width="1.3"/><path d="M4 4H10M14 4H20M20 4V10M20 14V20M20 20H14M10 20H4M4 20V14M4 10V4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="platform-card-title">Built for every screen</h3>
+            <p class="platform-card-text">A flawless experience on desktop, tablet, and mobile — so your properties look exceptional wherever buyers find them.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature quote / visual break -->
+    <section class="visual-break" aria-label="Brand statement">
+      <div class="visual-break-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=2000&auto=format&fit=crop" alt="" loading="lazy">
+        <div class="visual-break-overlay"></div>
+      </div>
+      <div class="container visual-break-content">
+        <p class="eyebrow reveal"><span class="eyebrow-line"></span><span>The Emaar Standard</span></p>
+        <blockquote class="visual-break-quote reveal">
+          “A home is not just where you live. <br><span class="title-italic">It’s where your life takes shape.</span>”
+        </blockquote>
+        <p class="visual-break-byline reveal">— Crafted for the Emaar Collection</p>
+      </div>
+    </section>
+
+    <!-- Enquiry / Lead capture -->
+    <section class="section section-enquiry" id="enquire" aria-labelledby="enquire-heading">
+      <div class="container enquiry-layout">
+        <div class="enquiry-intro">
+          <p class="eyebrow reveal"><span class="eyebrow-line"></span><span>Private Viewing</span></p>
+          <h2 class="section-title reveal" id="enquire-heading">Begin your <br><span class="title-italic">next chapter.</span></h2>
+          <p class="section-lead reveal">Register your interest and a dedicated Emaar property advisor will arrange a private viewing tailored to you.</p>
+
+          <div class="enquiry-points reveal">
+            <div class="enquiry-point">
+              <span class="enquiry-point-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.2"/><path d="M8.5 12L10.5 14L15.5 9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <p class="enquiry-point-title">Personalised consultation</p>
+                <p class="enquiry-point-text">Matched to your lifestyle, budget, and preferred community.</p>
+              </div>
+            </div>
+            <div class="enquiry-point">
+              <span class="enquiry-point-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.2"/><path d="M8.5 12L10.5 14L15.5 9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <p class="enquiry-point-title">Exclusive access</p>
+                <p class="enquiry-point-text">Preview signature residences and new releases before the wider market.</p>
+              </div>
+            </div>
+            <div class="enquiry-point">
+              <span class="enquiry-point-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.2"/><path d="M8.5 12L10.5 14L15.5 9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <p class="enquiry-point-title">No obligation</p>
+                <p class="enquiry-point-text">Your details are kept private and handled with care.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="enquiry-contact reveal">
+            <div class="enquiry-contact-item">
+              <p class="enquiry-contact-label">Sales gallery</p>
+              <p class="enquiry-contact-value">Downtown Dubai, UAE</p>
+            </div>
+            <div class="enquiry-contact-item">
+              <p class="enquiry-contact-label">Direct line</p>
+              <p class="enquiry-contact-value">+971 4 000 0000</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="enquiry-form-wrap reveal">
+          <form class="enquiry-form" id="enquiry-form" novalidate>
+            <div class="form-row">
+              <label class="field">
+                <span class="field-label">Full name</span>
+                <input class="field-input" type="text" name="name" id="field-name" autocomplete="name" placeholder="Your name" required>
+              </label>
+              <label class="field">
+                <span class="field-label">Email address</span>
+                <input class="field-input" type="email" name="email" id="field-email" autocomplete="email" placeholder="you@example.com" required>
+              </label>
+            </div>
+            <div class="form-row">
+              <label class="field">
+                <span class="field-label">Phone number</span>
+                <input class="field-input" type="tel" name="phone" id="field-phone" autocomplete="tel" placeholder="+971 50 000 0000">
+              </label>
+              <label class="field">
+                <span class="field-label">I'm interested in</span>
+                <div class="select-wrap">
+                  <select class="field-input field-select" name="interest" id="field-interest">
+                    <option value="The Grand Penthouse">The Grand Penthouse — Creek Harbour</option>
+                    <option value="Palm Hills Villa">Palm Hills Villa — Dubai Hills</option>
+                    <option value="The Address Residence">The Address Residence — Downtown</option>
+                    <option value="General enquiry">General enquiry</option>
+                  </select>
+                </div>
+              </label>
+            </div>
+            <label class="field">
+              <span class="field-label">Message <span class="field-optional">(optional)</span></span>
+              <textarea class="field-input field-textarea" name="message" id="field-message" rows="4" placeholder="Tell us what you're looking for..."></textarea>
+            </label>
+
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+
+            <button type="submit" class="btn btn-primary btn-block btn-submit">
+              <span class="btn-submit-text">Request a private viewing</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            </button>
+
+            <p class="form-note">By submitting, you agree to be contacted by an Emaar property advisor. We respect your privacy.</p>
+          </form>
+
+          <div class="enquiry-success" id="enquiry-success" aria-hidden="true">
+            <div class="enquiry-success-inner">
+              <div class="success-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.2"/><path d="M7.5 12L10.5 15L16.5 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <p class="eyebrow"><span class="eyebrow-line"></span><span>Enquiry received</span><span class="eyebrow-line"></span></p>
+              <h3 class="success-title">We'll be in touch, <span class="title-italic" id="success-name">friend</span>.</h3>
+              <p class="success-text">Thank you for your interest in <span id="success-interest" class="success-highlight">our collection</span>. A dedicated property advisor will contact you shortly to arrange your private viewing.</p>
+              <div class="success-summary" id="success-summary"></div>
+              <button type="button" class="btn btn-ghost" id="enquiry-reset">Send another enquiry</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-mark">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L3 8.5V21H9.5V14.5H14.5V21H21V8.5L12 2Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+              <path d="M12 2V8.5" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+          </span>
+          <span class="brand-name">EMAAR <span class="brand-light">VISTA</span></span>
+        </div>
+        <p class="footer-tagline">A cinematic real estate experience for the world's most admired communities.</p>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <p class="footer-heading">Collections</p>
+          <ul class="footer-links">
+            <li><a href="#collections" data-filter-link="penthouse">Penthouses</a></li>
+            <li><a href="#collections" data-filter-link="villa">Villas</a></li>
+            <li><a href="#collections" data-filter-link="apartment">Apartments</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Experience</p>
+          <ul class="footer-links">
+            <li><a href="#experience">Cinematic tours</a></li>
+            <li><a href="#platform">The platform</a></li>
+            <li><a href="#enquire">Book a viewing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Office</p>
+          <ul class="footer-links">
+            <li><span class="footer-text">Emaar Sales Gallery</span></li>
+            <li><span class="footer-text">Downtown Dubai, UAE</span></li>
+            <li><span class="footer-text">+971 4 000 0000</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-copy">&copy; <span id="footer-year"></span> Emaar Vista. An independent showcase concept. Not an official Emaar website.</p>
+      <p class="footer-note">Crafted with care for an exceptional viewing experience.</p>
+    </div>
+  </footer>
+
+  <!-- Property detail modal -->
+  <div class="modal" id="property-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" id="modal-close" aria-label="Close details">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+      </button>
+      <div class="modal-layout">
+        <div class="modal-media">
+          <img id="modal-image" src="" alt="" class="modal-image">
+          <div class="modal-media-overlay"></div>
+          <div class="modal-media-caption">
+            <span class="badge badge-gold" id="modal-badge">Signature</span>
+            <p class="modal-media-location" id="modal-location"></p>
+          </div>
+        </div>
+        <div class="modal-body">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span>The Residence</span></p>
+          <h2 class="modal-title" id="modal-title"></h2>
+          <p class="modal-tagline" id="modal-tagline"></p>
+          <p class="modal-description" id="modal-description"></p>
+
+          <div class="modal-specs" id="modal-specs"></div>
+
+          <div class="modal-divider"></div>
+
+          <p class="modal-price-label">Starting from</p>
+          <p class="modal-price" id="modal-price"></p>
+
+          <div class="modal-actions">
+            <a class="btn btn-primary" href="#enquire" id="modal-enquire">
+              <span>Request a private viewing</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            </a>
+            <button class="btn btn-ghost-dark" id="modal-tour">Explore rooms</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
